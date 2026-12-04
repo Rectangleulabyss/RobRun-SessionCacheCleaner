@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="62" viewBox="0 0 340 62" fill="none">
+  <defs>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="340" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-15%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#FACC15" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="336" height="58" rx="14" fill="url(#btnGrad)" filter="url(#glow)"/>
+  <rect x="3" y="3" width="334" height="56" rx="13" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+  <path d="M36 22V36M36 36L30 30M36 36L42 30M26 41H46" stroke="#0B101B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="184" y="36" text-anchor="middle" fill="#0B101B" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="0.4">Download RobRun-CacheCleaner</text>
+</svg>
